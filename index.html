@@ -303,6 +303,124 @@
   .nav-links a{white-space:nowrap}
   .hero h1{font-size:clamp(2rem,4.6vw,3.3rem);max-width:21ch;margin-left:auto;margin-right:auto;overflow-wrap:break-word}
   @media (max-width:1240px){.nav-cta{display:none}}
+
+  /* ===== REDESIGN 2026: stile "avventura e natura" ===== */
+  :root{--dark:#0f180a;--dark-2:#16230f;--dark-3:#1d2f14;--cream-tx:#f4efdd}
+  body{background:var(--paper)}
+  header.nav{background:rgba(15,24,10,.96);border-bottom:1px solid #2c4522}
+  .nav-brand{color:var(--cream-tx)}
+  .nav-brand span b{color:var(--arancio)}
+  .nav-links a{color:#d7dcc0}
+  .nav-links a:hover{color:#fff}
+  .burger{color:var(--cream-tx)}
+  .nav-cta{border-radius:3px}
+
+  .hero{position:relative;text-align:left;padding:0;overflow:hidden;min-height:560px;background:var(--dark);color:var(--cream-tx);display:flex;align-items:center}
+  .hero-photo{position:absolute;top:0;right:0;bottom:0;width:62%;background:url(/img/hero-cacciatore.jpg) center 30%/cover no-repeat}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dark) 0%,rgba(15,24,10,.78) 22%,rgba(15,24,10,.15) 62%,rgba(15,24,10,.35) 100%),linear-gradient(0deg,rgba(15,24,10,.7),transparent 35%)}
+  .hero .wrap{position:relative;z-index:2;width:100%;padding-top:64px;padding-bottom:64px}
+  .hero-eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:"Oswald";text-transform:uppercase;letter-spacing:.28em;font-size:.85rem;color:#a6c25f;margin-bottom:22px}
+  .hero-eyebrow::before{content:"";width:44px;height:3px;background:var(--arancio)}
+  .hero h1{color:#fff;font-style:italic;font-weight:700;font-size:clamp(2.2rem,5vw,3.9rem);line-height:1.02;max-width:15ch;margin:0 0 20px;text-align:left;overflow-wrap:break-word;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+  .hero h1 em{color:var(--arancio)}
+  .hero p.lead{margin:0 0 20px;max-width:46ch;color:#d7dcc0;font-size:clamp(1.02rem,1.5vw,1.2rem)}
+  .hero-sub{font-family:"Oswald";text-transform:uppercase;letter-spacing:.2em;color:var(--arancio);font-size:.95rem;margin-bottom:28px}
+  .hero-actions{justify-content:flex-start}
+  .btn-ghost{border-color:rgba(244,239,221,.55);color:var(--cream-tx)}
+  .btn-ghost:hover{border-color:var(--arancio);background:rgba(232,121,30,.12)}
+  .trust{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px}
+  .trust div{display:flex;align-items:center;gap:12px;background:rgba(15,24,10,.62);border:1px solid rgba(166,194,95,.28);backdrop-filter:blur(4px);padding:12px 18px;border-radius:4px;font-family:"Oswald";text-transform:uppercase;letter-spacing:.05em;font-size:.82rem;color:var(--cream-tx);line-height:1.2}
+  .trust svg{width:26px;height:26px;stroke:var(--arancio);fill:none;stroke-width:1.7;flex:0 0 26px}
+
+  /* fascia Scuola · Bosco · Azione */
+  .band{background:linear-gradient(90deg,var(--dark-2),var(--dark-3));color:var(--cream-tx);position:relative;overflow:hidden;border-top:3px solid var(--arancio)}
+  .band-inner{display:grid;grid-template-columns:repeat(3,1fr) 1.15fr;align-items:stretch}
+  .band-item{padding:38px 28px;border-right:1px solid rgba(166,194,95,.18);display:flex;gap:16px;align-items:flex-start}
+  .band-item svg{width:44px;height:44px;stroke:var(--arancio);fill:none;stroke-width:1.5;flex:0 0 44px}
+  .band-item h3{color:#fff;font-size:1.5rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+  .band-item p{color:#c3cca4;font-size:.95rem;line-height:1.5}
+  .band-photo{background:url(/img/cervo.jpg) center/cover no-repeat;min-height:150px;position:relative}
+  .band-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dark-3),rgba(29,47,20,.1) 55%)}
+
+  /* chi siamo con foto */
+  #chi-siamo{background:var(--cream)}
+  .about-photo{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+  .about-img{position:relative;border-radius:6px;overflow:hidden;box-shadow:0 22px 50px rgba(30,45,18,.25);aspect-ratio:4/3;background:url(/img/binocolo-roccia.jpg) center/cover no-repeat}
+  .about-img::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--arancio)}
+  .about-photo h2{font-size:clamp(1.8rem,3.6vw,2.7rem);text-transform:uppercase;margin-bottom:18px}
+  .about-photo p{color:var(--muta);font-size:1.08rem;margin-bottom:14px}
+  .about-photo p.big{color:var(--verde);font-size:1.2rem;line-height:1.55}
+  .figures-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  .figures-row .fig{background:#fff;border:1px solid var(--line);border-left:4px solid var(--arancio);padding:14px 16px;border-radius:3px}
+  .figures-row .fig .n{font-size:1.2rem}
+  .figures-row .fig .l{font-size:.85rem;line-height:1.3}
+
+  /* titoli sezione e card più decisi */
+  .sec-head h2{font-style:italic}
+  .rule{width:72px;height:5px}
+  .section.collab{background:var(--paper)}
+  .partner-card{background:#fff;border-radius:6px}
+  .cat{border-radius:6px;border-top:4px solid var(--arancio)}
+  .cat-top{background:linear-gradient(160deg,#1d2f14,#2d4520);border-bottom:0}
+  .cat-top svg{stroke:#e8c28a;width:70px;height:70px}
+  .section.alt{background:var(--cream)}
+  .post{border-top:4px solid var(--oliva)}
+  .nl-card{border-radius:6px}
+  #novita{background:linear-gradient(180deg,var(--paper),#eef0df)}
+
+  /* Dove siamo (scuro) */
+  #contatti{background:var(--dark);color:var(--cream-tx);position:relative;overflow:hidden}
+  #contatti::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 400px at 85% 0%,rgba(232,121,30,.12),transparent 60%);pointer-events:none}
+  #contatti .wrap{position:relative}
+  #contatti .sec-head h2{color:#fff}
+  #contatti .sec-head p{color:#c3cca4}
+  #contatti .info-row{border-top-color:rgba(166,194,95,.2)}
+  #contatti .info-row .k{color:#a6c25f}
+  #contatti .info-row .v{color:var(--cream-tx)}
+  #contatti .info-row .v a:hover{color:var(--arancio)}
+  #contatti .hours span,#contatti .hours .closed{color:var(--cream-tx)}
+  #contatti .hours .closed{color:#b7bd98}
+  .map{background:#1a2a12;border-color:#2c4522;box-shadow:0 18px 44px rgba(0,0,0,.4)}
+  .map .mapgrid rect{fill:#1a2a12}
+  .map .mapgrid g{stroke:#263b1b}
+  .map .mapgrid path[stroke="#cdd4b4"]{stroke:#2f4a22}
+  .map .card{background:rgba(15,24,10,.9);border-color:#2c4522;backdrop-filter:blur(6px)}
+  .map .card h3{color:#fff}.map .card p{color:#c3cca4}
+
+  /* footer ricco */
+  footer{background:#0a1106;padding-top:60px}
+  .foot-grid{grid-template-columns:1.3fr .8fr .8fr 1.3fr}
+  .nl-form{display:flex;gap:0;margin-top:6px}
+  .nl-form input{flex:1;min-width:0;padding:12px 14px;border:1px solid #2c4522;border-right:0;background:#111c0b;color:var(--cream-tx);font-family:"Barlow";font-size:.95rem;border-radius:3px 0 0 3px}
+  .nl-form input:focus{outline:none;border-color:var(--arancio)}
+  .nl-form button{background:var(--arancio);color:#fff;border:0;font-family:"Oswald";text-transform:uppercase;letter-spacing:.06em;font-weight:600;padding:0 18px;cursor:pointer;border-radius:0 3px 3px 0}
+  .nl-form button:hover{background:var(--arancio-scuro)}
+  .foot-note{color:#8c9470;font-size:.8rem;margin-top:8px}
+  .foot-claim{font-family:"Oswald";text-transform:uppercase;letter-spacing:.22em;color:var(--arancio);font-size:.8rem;margin-top:14px}
+
+  @media (max-width:1100px){.band-inner{grid-template-columns:repeat(3,1fr)}.band-photo{grid-column:1/-1;min-height:130px}}
+  @media (max-width:900px){
+    .hero{min-height:0;align-items:flex-end}
+    .hero-photo{width:100%;opacity:.55}
+    .hero-photo::after{background:linear-gradient(0deg,var(--dark) 8%,rgba(15,24,10,.55) 70%,rgba(15,24,10,.35))}
+    .hero .wrap{padding-top:120px;padding-bottom:44px}
+    .hero h1{max-width:none}
+    .band-inner{grid-template-columns:1fr}
+    .band-item{border-right:0;border-bottom:1px solid rgba(166,194,95,.18);padding:26px 22px}
+    .about-photo,.figures-row,.foot-grid{grid-template-columns:1fr}
+    .nav-links.open{background:var(--dark)!important;border-bottom:1px solid #2c4522!important}
+    .nav-links.open a{color:#e6e6d2!important}
+  }
+
+  /* rifiniture */
+  .nav-inner{gap:16px}
+  .nav-links{gap:16px}
+  .nav-links a{font-size:.84rem;letter-spacing:.04em}
+  .nav-brand{font-size:1.05rem}
+  .nav-cta{white-space:nowrap;padding:10px 16px;font-size:.82rem}
+  @media (max-width:1320px){.nav-cta{display:none}}
+  .hero h1{font-size:clamp(2rem,4.2vw,3.5rem);max-width:17ch;hyphens:none;word-break:normal;overflow-wrap:normal}
+  @media (max-width:520px){.hero h1{font-size:1.85rem}}
 </style>
 </head>
 <body>
@@ -333,46 +451,45 @@
 
 <!-- HERO -->
 <section class="hero" id="top">
-  <svg class="topo" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-    <g fill="none" stroke="#e3dfc8" stroke-width="1.6">
-      <path d="M-50 480 C 250 400 420 520 720 440 C 1020 360 1200 480 1500 400"/>
-      <path d="M-50 540 C 250 460 420 580 720 500 C 1020 420 1200 540 1500 460"/>
-      <path d="M-50 420 C 250 340 420 460 720 380 C 1020 300 1200 420 1500 340"/>
-      <path d="M-50 360 C 250 300 460 380 720 320 C 1000 260 1220 360 1500 300"/>
-    </g>
-  </svg>
+  <div class="hero-photo" role="img" aria-label="Cacciatore che osserva con il binocolo in montagna al tramonto"></div>
   <div class="wrap">
-    <img class="hero-logo"  alt="Cal Resana Outdoor — logo" src="/img/logo.webp" width="480" height="381" fetchpriority="high">
-    <div class="tagline">Scuola<span class="dot">•</span>Bosco<span class="dot">•</span>Azione</div>
-    <h1>Abbigliamento e attrezzatura da caccia di <em>alta qualità</em>, per montagna e pianura</h1>
+    <div class="hero-eyebrow">Scuola &bull; Bosco &bull; Azione</div>
+    <h1>Abbigliamento e attrezzatura da caccia di <em>alta qualit&agrave;</em></h1>
+    <div class="hero-sub">Per montagna e pianura</div>
     <p class="lead">Abbigliamento tecnico, visione notturna e ottiche di precisione, scelti e provati sul campo. In negozio trovi il prodotto giusto e chi sa spiegartelo.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#prodotti">Scopri i prodotti</a>
       <a class="btn btn-ghost" href="#contatti">Dove siamo</a>
     </div>
+    <div class="trust">
+      <div><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Prodotti<br>selezionati</div>
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>Consulenza<br>in negozio</div>
+      <div><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.4 2.4-2.6-.6-.6-2.6z"/></svg>Assistenza dopo<br>l'acquisto</div>
+    </div>
+  </div>
+</section>
+
+<!-- FASCIA SCUOLA BOSCO AZIONE -->
+<section class="band" aria-label="Scuola, Bosco, Azione">
+  <div class="band-inner">
+    <div class="band-item"><svg viewBox="0 0 48 48"><path d="M24 8L3 18l21 10 21-10z"/><path d="M11 23v11c0 3 6 6 13 6s13-3 13-6V23"/><path d="M45 18v13"/></svg><div><h3>Scuola</h3><p>Formazione, prove pratiche e consigli di chi l'attrezzatura la usa.</p></div></div>
+    <div class="band-item"><svg viewBox="0 0 48 48"><path d="M24 4l9 13h-5l8 12H12l8-12h-5z"/><path d="M24 29v15"/><path d="M6 44h36"/></svg><div><h3>Bosco</h3><p>Prodotti provati sul campo: pioggia, fango e notti al freddo.</p></div></div>
+    <div class="band-item"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="8"/><path d="M24 4v10M24 34v10M4 24h10M34 24h10"/></svg><div><h3>Azione</h3><p>Dalla battuta all'appostamento: attrezzatura tarata e pronta.</p></div></div>
+    <div class="band-photo" role="img" aria-label="Cervo nel bosco"></div>
   </div>
 </section>
 
 <!-- CHI SIAMO -->
 <section class="section" id="chi-siamo">
-  <div class="wrap">
-    <div class="sec-head">
+  <div class="wrap about-photo">
+    <div class="about-img" role="img" aria-label="Binocolo appoggiato su una roccia muschiosa"></div>
+    <div>
       <div class="rule"></div>
       <h2>Tre parole, un modo di stare fuori</h2>
-      <p>Cal Resana Outdoor nasce dalla passione per il bosco e per la precisione. Non vendiamo solo attrezzatura: la usiamo, la insegniamo e la mettiamo alla prova.</p>
-    </div>
-    <div class="pillars">
-      <div class="pillar"><div class="pk">Scuola</div><h3>Formazione e consigli</h3><p>Corsi, prove pratiche e assistenza. Ti spieghiamo come tarare un'ottica, leggere il campo e scegliere l'attrezzatura adatta a te.</p></div>
-      <div class="pillar"><div class="pk">Bosco</div><h3>Prodotti provati sul campo</h3><p>Abbigliamento e strumenti selezionati per resistere a pioggia, fango e notti al freddo. Se lo vendiamo, lo abbiamo usato.</p></div>
-      <div class="pillar"><div class="pk">Azione</div><h3>Pronti quando conta</h3><p>Dalla battuta all'appostamento notturno: ti prepariamo l'attrezzatura giusta, tarata e pronta all'uso.</p></div>
-    </div>
-    <div class="about">
-      <div>
-        <p>Siamo un negozio fisico gestito da appassionati. Chi ti serve al bancone è la stessa persona che quella giacca l'ha indossata sotto la pioggia e quel cannocchiale l'ha tarato all'alba.</p>
-        <p>Per questo non ci limitiamo a consegnarti una scatola: ti aiutiamo a capire cosa ti serve davvero, ti mostriamo come si usa e restiamo il tuo punto di riferimento anche dopo l'acquisto.</p>
-        <p>Vieni a trovarci: prova l'attrezzatura di persona, raccontaci cosa ti serve e costruiamo insieme il tuo equipaggiamento.</p>
-      </div>
-      <div class="figures">
+      <p class="big">Cal Resana Outdoor nasce dalla passione per il bosco e per la precisione. Non vendiamo solo attrezzatura: la usiamo, la insegniamo e la mettiamo alla prova.</p>
+      <p>Siamo un negozio fisico gestito da appassionati. Chi ti serve al bancone &egrave; la stessa persona che quella giacca l'ha indossata sotto la pioggia e quel cannocchiale l'ha tarato all'alba.</p>
+      <p>Vieni a trovarci: prova l'attrezzatura di persona, raccontaci cosa ti serve e costruiamo insieme il tuo equipaggiamento.</p>
+      <div class="figures-row">
         <div class="fig"><div class="n">Su misura</div><div class="l">Consulenza personale in negozio</div></div>
         <div class="fig"><div class="n">Tarature</div><div class="l">Ottiche pronte all'uso</div></div>
         <div class="fig"><div class="n">Assistenza</div><div class="l">Anche dopo l'acquisto</div></div>
@@ -551,10 +668,18 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <img class="logo-img" alt="Cal Resana Outdoor" src="/img/logo-nav.webp" width="112" height="89">
-        <p>Abbigliamento outdoor, visione notturna e ottiche di precisione. Scuola, bosco, azione.</p>
+        <p>Abbigliamento outdoor, visione notturna e ottiche di precisione.</p>
+        <div class="foot-claim">Scuola &bull; Bosco &bull; Azione</div>
       </div>
       <div class="foot-col"><h4>Reparti</h4><a href="#prodotti">Abbigliamento</a><a href="#prodotti">Visione notturna</a><a href="#prodotti">Cannocchiali &amp; ottiche</a><a href="#consigli">Consigli dal campo</a></div>
       <div class="foot-col"><h4>Contatti</h4><a href="tel:+3904381961796">+39 0438 1961796</a><a href="mailto:calresanaoutdoor@gmail.com">calresanaoutdoor@gmail.com</a><a href="#contatti">Dove siamo</a></div>
+      <div class="foot-col"><h4>Resta aggiornato</h4>
+        <form class="nl-form" onsubmit="return nlSubmit(this)">
+          <input type="email" name="email" placeholder="La tua email" required aria-label="La tua email">
+          <button type="submit">Iscriviti</button>
+        </form>
+        <div class="foot-note">Novit&agrave; e promozioni dal negozio. Si apre il tuo programma di posta per confermare la richiesta.</div>
+      </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="yr"></span> Cal Resana Outdoor · P.IVA <span id="piva" title="">05459010269</span></span>
@@ -705,6 +830,7 @@
   <img id="lightboxImg" src="" alt="Locandina">
 </div>
 
+<script>function nlSubmit(f){var e=encodeURIComponent(f.email.value);location.href='mailto:calresanaoutdoor@gmail.com?subject='+encodeURIComponent('Iscrizione novit\u00e0 e promozioni')+'&body='+encodeURIComponent('Vorrei ricevere novit\u00e0 e promozioni di Cal Resana Outdoor. La mia email: ')+decodeURIComponent(e);return false}</script>
 <script src="firebase-config.js"></script>
 <script src="locandine.js"></script>
 <script>
